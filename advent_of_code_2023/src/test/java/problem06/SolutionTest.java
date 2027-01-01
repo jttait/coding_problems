@@ -56,11 +56,11 @@ class SolutionTest {
     }
 
     @Test
-    void shouldBe503424forAdventOfCodeInputWithCorrectKerning() throws Exception {
+    void shouldBe32607562forAdventOfCodeInputWithCorrectKerning() throws Exception {
         Reader reader = new Reader();
         PuzzleInput puzzleInput = reader.readAndCorrectKerning("problem06_input.txt");
         Solution solution = new Solution();
         long result = solution.countAndMultipyRecordBeatingWays(puzzleInput);
-        Assertions.assertEquals(71503, result);
+        Assertions.assertEquals(32607562, result);
     }
 }
